@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en" class="dark scroll-smooth">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <script>
+      window.addEventListener(
+        'error',
+        function (event) {
+          if (
+            event &&
+            typeof event.filename === 'string' &&
+            event.filename.indexOf('chrome-extension://') === 0
+          ) {
+            event.stopImmediatePropagation();
+            event.preventDefault();
+          }
+        },
+        true
+      );
+    </script>
+    <title>ANACONDA STUDIO — Creative Vision & Video Production</title>
+    <meta
+      name="description"
+      content="ANACONDA STUDIO — A new identity, a different vision, a new chapter. Explore official studio productions and creative visual work."
+    />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="ANACONDA STUDIO" />
+    <meta property="og:title" content="ANACONDA STUDIO — Creative Vision & Video Production" />
+    <meta
+      property="og:description"
+      content="Creative vision. Precise execution. Extraordinary results. Official portfolio for ANACONDA STUDIO."
+    />
+    <meta property="og:image" content="/assets/aistudio/photo_2026-12-10_17-01-43_910d97a0.jpg" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="ANACONDA STUDIO — Creative Vision & Video Production" />
+    <meta
+      name="twitter:description"
+      content="Creative vision. Precise execution. Extraordinary results. Official portfolio for ANACONDA STUDIO."
+    />
+    <meta name="twitter:image" content="/assets/aistudio/photo_2026-12-10_17-01-43_910d97a0.jpg" />
+    <meta name="theme-color" content="#050505" />
+    <link rel="icon" type="image/jpeg" href="/assets/aistudio/photo_2026-12-10_17-01-43_910d97a0.jpg" />
+    <link rel="apple-touch-icon" href="/assets/aistudio/photo_2026-12-10_17-01-43_910d97a0.jpg" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&family=Outfit:wght@500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "Organization",
+        "name": "ANACONDA STUDIO",
+        "description": "Creative design and video production studio dedicated to transforming ideas into powerful visual experiences.",
+        "sameAs": [
+          "https://www.tiktok.com/@anaconda.studio"
+        ]
+      }
+    </script>
+  </head>
+  <body class="bg-[#050505] text-white antialiased selection:bg-[#E50914] selection:text-white">
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
